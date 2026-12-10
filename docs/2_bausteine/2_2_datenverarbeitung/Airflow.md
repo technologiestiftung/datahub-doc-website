@@ -35,7 +35,7 @@ Apache Airflow erlaubt das Definieren von Workflows als Code („DAGs“) und st
 
 ### Airflow im Data Hub
 
-Im Data Hub übernimmt Airflow die zentrale Rolle bei der Automatisierung von ETL-Prozessen, beim Laden von Rohdaten aus MinIO oder APIs in Datenbanken und beim Auslösen weiterer Analysen und Visualisierungen. Airflow sorgt dafür, dass Datenpipelines zuverlässig laufen, sich wiederholen lassen und Änderungen an Input-Daten automatisch verarbeitet werden. Airflow kann auch längere Skripte ausführen, die aufeinander aufbauen. Diese Skripte werden in Python geschrieben und können komplexe Abhängigkeiten zwischen Aufgaben modellieren, sodass ein Arbeitsschritt erst startet, wenn die vorherigen erfolgreich abgeschlossen wurden. Dadurch lassen sich umfangreiche Datenprozesse modular und wiederholbar gestalten.
+Im Data Hub übernimmt Airflow die zentrale Rolle bei der Automatisierung von ETL-Prozessen, beim Laden von Rohdaten aus RustFS oder APIs in Datenbanken und beim Auslösen weiterer Analysen und Visualisierungen. Airflow sorgt dafür, dass Datenpipelines zuverlässig laufen, sich wiederholen lassen und Änderungen an Input-Daten automatisch verarbeitet werden. Airflow kann auch längere Skripte ausführen, die aufeinander aufbauen. Diese Skripte werden in Python geschrieben und können komplexe Abhängigkeiten zwischen Aufgaben modellieren, sodass ein Arbeitsschritt erst startet, wenn die vorherigen erfolgreich abgeschlossen wurden. Dadurch lassen sich umfangreiche Datenprozesse modular und wiederholbar gestalten.
 
   <div className="w-full justify-center items-center pt-4">
     <img
@@ -51,7 +51,7 @@ Im Data Hub übernimmt Airflow die zentrale Rolle bei der Automatisierung von ET
 
 Airflow wird im Data Hub insbesondere für folgende Aufgaben genutzt:
 
-- Skript-basiertes Laden von Daten aus MinIO, APIs oder anderen Datenquellen, um die Daten in die Datenbanken des Data Hub zu schreiben.
+- Skript-basiertes Laden von Daten aus RustFS, APIs oder anderen Datenquellen, um die Daten in die Datenbanken des Data Hub zu schreiben.
 - Ausführung von Python-Skripten, um komplexe Verarbeitungsschritte auszuführen, wie Geocodierung, Anonymisierung oder Verschneidung von Daten.
 - Aufsetzen von Trigger-basierten Verarbeitungen (z. B. bei neuen Dateien oder Zeitplänen)
 - Monitoring von Datenflüssen und Logging von Ereignissen sowie Datenqualitätsprüfungen  
@@ -59,7 +59,7 @@ Airflow wird im Data Hub insbesondere für folgende Aufgaben genutzt:
 :::tip Fiktives Praxisbeispiel
 
 **„Anonymisierte Nutzungsinformationen für Bibliotheken“ 🗂️**  
-Alle öffentlichen Bibliotheken Berlins erfassen monatlich pseudonymisierte Daten zu Ausleihvorgängen und Nutzermerkmalen (zum Beispiel ungefähre Wohnlage und Altersgruppen). Die Rohdaten werden in MinIO abgelegt. Airflow steuert die ETL-Pipelines: Bereinigung, Aggregation und vollständige Anonymisierung. Die aufbereiteten Daten fließen in Dashboards, die Bibliotheksleitungen, Bezirksämter und die Senatsverwaltung für Analyse und Steuerung nutzen. Nachmeldungen oder Korrekturen der Bibliotheken lösen automatisch ein Update der aggregierten Ergebnisse aus.
+Alle öffentlichen Bibliotheken Berlins erfassen monatlich pseudonymisierte Daten zu Ausleihvorgängen und Nutzermerkmalen (zum Beispiel ungefähre Wohnlage und Altersgruppen). Die Rohdaten werden in RustFS abgelegt. Airflow steuert die ETL-Pipelines: Bereinigung, Aggregation und vollständige Anonymisierung. Die aufbereiteten Daten fließen in Dashboards, die Bibliotheksleitungen, Bezirksämter und die Senatsverwaltung für Analyse und Steuerung nutzen. Nachmeldungen oder Korrekturen der Bibliotheken lösen automatisch ein Update der aggregierten Ergebnisse aus.
 
 :::
 
@@ -93,7 +93,7 @@ Airflow erfordert Kenntnisse in Python und Datenbankkonzepten sowie ein Verstän
       <p>
       Typische Inputs für Airflow im Data Hub:
 
-      - Rohdaten aus MinIO (CSV, JSON, GeoJSON)  
+      - Rohdaten aus RustFS (CSV, JSON, GeoJSON)
       - Tabellen aus PostgreSQL-Datenbanken  
       - Externe APIs oder Open Data-Quellen  
       - Trigger-Ereignisse wie neue Dateien oder geplante Zeitpunkte
@@ -113,7 +113,7 @@ Airflow erfordert Kenntnisse in Python und Datenbankkonzepten sowie ein Verstän
       Airflow erzeugt:
 
       - Strukturierte Datentabellen in den Data Hub-Datenbanken
-      - Dateien, die in MinIO abgelegt werden
+      - Dateien, die in RustFS abgelegt werden
       - Verarbeitete und veredelte Daten durch Skripte
       - Logs und Monitoring-Informationen zur Nachvollziehbarkeit der Prozesse
       </p>

@@ -11,7 +11,7 @@ const toolList = [
   { name: 'gravitee', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
   { name: 'node_red', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
   { name: 'geoserver', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
-  { name: 'minio', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
+  { name: 'rustfs', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
   { name: 'pgadmin', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
   { name: 'piveau', size: 'w-32 h-32', bgColor: 'berlin-yellow' },
 ];

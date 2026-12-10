@@ -35,7 +35,7 @@ Node-Red ist ein Low-Code-Tool, das Datenströme über eine grafische Oberfläch
 
 ### Node-Red im Data Hub
 
-Im Data Hub wird Node-Red eingesetzt, um Daten aus MinIO, Datenbanken oder APIs zu verarbeiten, ETL-Prozesse zu steuern oder Daten an die PostgreSQL-Datenbanken des Data Hub weiterzuleiten, welche wiederum die Daten den Analyse- und Visualisierungstools wie Superset zur Verfügung stellt. Über Programmcode-Elemente im Node-Red-Flow können die Daten zu einem gewissen Grad vorverarbeitet oder geprüft werden. Dadurch können Verwaltungsprozesse automatisiert und wiederholbare Workflows ohne tiefe Programmierkenntnisse erstellt werden.
+Im Data Hub wird Node-Red eingesetzt, um Daten aus RustFS, Datenbanken oder APIs zu verarbeiten, ETL-Prozesse zu steuern oder Daten an die PostgreSQL-Datenbanken des Data Hub weiterzuleiten, welche wiederum die Daten den Analyse- und Visualisierungstools wie Superset zur Verfügung stellt. Über Programmcode-Elemente im Node-Red-Flow können die Daten zu einem gewissen Grad vorverarbeitet oder geprüft werden. Dadurch können Verwaltungsprozesse automatisiert und wiederholbare Workflows ohne tiefe Programmierkenntnisse erstellt werden.
 
   <div className="w-full justify-center items-center pt-4">
     <img
@@ -58,7 +58,7 @@ Node-Red wird im Data Hub insbesondere für folgende Dinge eingesetzt:
 :::tip Fiktives Praxisbeispiel
 
 **„Bezirkliche Datensammlung mit automatischer Vereinheitlichung“** 🗂️  
-Alle 12 Bezirke laden regelmäßig eine geupdatete Datentabelle in MinIO zu einem gemeinsamen Thema hoch, zum Beispiel zu Sozialraumindikatoren. Sobald ein Bezirk neue Daten ablegt, startet automatisch ein Prozess in Node-Red: Die Struktur des Datensatzes wird geprüft und die Daten werden in eine konsolidierte Datenbank geschrieben. Diese versorgt Berichte und Dashboards für die Senatsverwaltung.
+Alle 12 Bezirke laden regelmäßig eine geupdatete Datentabelle in RustFS zu einem gemeinsamen Thema hoch, zum Beispiel zu Sozialraumindikatoren. Sobald ein Bezirk neue Daten ablegt, startet automatisch ein Prozess in Node-Red: Die Struktur des Datensatzes wird geprüft und die Daten werden in eine konsolidierte Datenbank geschrieben. Diese versorgt Berichte und Dashboards für die Senatsverwaltung.
 
 :::
 
@@ -92,7 +92,7 @@ Auch wenn Node-RED als Low-Code-Tool über eine einfach aufgebaute grafische Obe
       <p>
       Typische Inputs für Node-Red-Flows im Data Hub sind:
 
-      - Rohdaten aus MinIO (CSV, JSON, GeoJSON)  
+      - Rohdaten aus RustFS (CSV, JSON, GeoJSON)
       - Datenbanktabellen 
       - REST- oder SOAP-APIs von Fachverfahren  
       - Open Data aus Simple Search oder anderen Quellen
@@ -112,7 +112,7 @@ Auch wenn Node-RED als Low-Code-Tool über eine einfach aufgebaute grafische Obe
       Node-Red produziert oder leitet weiter:
 
       - Strukturierte Datentabellen in die Data Hub Datenbanken
-      - Dateien an MinIO   
+      - Dateien an RustFS
       - Logs und Monitoring-Informationen zur Nachvollziehbarkeit der Prozesse
       </p>
     </div>
@@ -131,7 +131,7 @@ Auch wenn Node-RED als Low-Code-Tool über eine einfach aufgebaute grafische Obe
 
 ## Beispiele
 
-Node-RED kommt unter anderem in diesen Pilotprojekten zum Einsatz, um Rohdaten in Form von CSV-Dateien aus MinIO auszulesen und in die Datenbank zu schreiben, und diese somit für die anschließenden Datenverarbeitungsprozesse und dann für Visualisierungen zur Verfügung zu stellen:
+Node-RED kommt unter anderem in diesen Pilotprojekten zum Einsatz, um Rohdaten in Form von CSV-Dateien aus RustFS auszulesen und in die Datenbank zu schreiben, und diese somit für die anschließenden Datenverarbeitungsprozesse und dann für Visualisierungen zur Verfügung zu stellen:
 
 - [Datenbasierte Bibliothekssteuerung: Monitoring von Ausleihen und Angeboten zur Steuerung der Makulatur](/docs/anwendungen/datenbasierte_bibliothek)
 - [Digitales Landesgleichstellungsmonitoring: Visualisierung von Kennzahlen zur Gleichstellung in Berlin](/docs/anwendungen/landesgleichstellung)
