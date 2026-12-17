@@ -130,7 +130,7 @@ Zudem ist perspektivisch angedacht, das Dashboard externen Interessierten zugän
 
 ### Technische Umsetzung
 
-- **Manueller Dateiupload:** Nicht öffentlich verfügbare Datensätze werden bei Bedarf manuell im Objektspeicher ([RustFS](/docs/bausteine/2_1_datenverwaltung/Minio)) des Data Hub abgelegt.
+- **Manueller Dateiupload:** Nicht öffentlich verfügbare Datensätze werden bei Bedarf manuell im Objektspeicher ([RustFS](/docs/bausteine/2_1_datenverwaltung/rustfs)) des Data Hub abgelegt.
 - **Datenanbindung und ETL:** Öffentlich verfügbare Daten werden von den bestehenden Datenverarbeitungsskripten automatisiert abgerufen, ebenfalls unverändert gespeichert und mit den Komponenten des Data Hub ausgeführt und orchestriert.
 - **Datenhaltung und Datenmodell:** Die transformierten Daten werden in der relationalen Datenbank ([pgAdmin](/docs/bausteine/2_1_datenverwaltung/pgAdmin)) des Data Hub abgelegt. Über ein Mapping der Wirtschaftszweig-Klassifikationen entsteht ein gemeinsames Datenmodell, das Auswertungen über Quellen hinweg ermöglicht.
 - **Aufbereitung für die Analyse:** Auf dieser Basis werden in [Superset](/docs/bausteine/2_3_datenvisualisierung/Superset) virtuelle Datensätze angelegt. Dies sind per SQL definierte Sichten, die die Kennzahlen in der für das Dashboard benötigten Form bereitstellen, ohne die zugrunde liegenden Tabellen zu verändern.
@@ -154,7 +154,7 @@ Für die Anforderungserhebung und die Einbindung der Beteiligten wurden unter an
 - **Regelmäßige Abstimmungstermine** zwischen SenWEB und Data Hub Team
 - **Workshops** zur Bedarfserhebung und Konzeption des Dashboards
 - **Ticketing-System** zur Koordinierung der Umsetzung in Asana
-- **Aufbau der Datenpipeline** [RustFS](/docs/bausteine/2_1_datenverwaltung/Minio), [pgAdmin](/docs/bausteine/2_1_datenverwaltung/pgAdmin) und [Apache Airflow](/docs/bausteine/2_2_datenverarbeitung/Airflow)
+- **Aufbau der Datenpipeline** [RustFS](/docs/bausteine/2_1_datenverwaltung/rustfs), [pgAdmin](/docs/bausteine/2_1_datenverwaltung/pgAdmin) und [Apache Airflow](/docs/bausteine/2_2_datenverarbeitung/Airflow)
 - **Entwicklung des Dashboards** in [Superset](/docs/bausteine/2_3_datenvisualisierung/Superset)
 - **Onboarding** der künftigen Verantwortlichen zur Inbetriebnahme des Dashboards
 

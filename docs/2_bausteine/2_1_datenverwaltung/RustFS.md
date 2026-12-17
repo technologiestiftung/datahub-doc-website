@@ -3,7 +3,7 @@ sidebar_position: 1
 hide_title: true
 description: Dies ist der zentrale Wissensspeicher des prototypischen Data Hub Berlins, der urbanen Datenplattform der Berliner Verwaltung. Hier findest du Informationen zu Hintergründen, Aufbau und Anwendungsfällen der Plattform.
 title: RustFS
-slug: Minio
+slug: rustfs
 ---
 
 import styles from '/docs/docs.module.css';

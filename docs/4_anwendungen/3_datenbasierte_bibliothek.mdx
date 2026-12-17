@@ -149,7 +149,7 @@ Der Data Hub wird eingesetzt, um den Prozess zur Vorbereitung der Daten zu autom
 Die Umsetzung im Data Hub Berlin basiert auf einer modularen Datenpipeline, von der Ablage über die Verarbeitung bis zur Analyse.  
 
 1. **Speicherung:**  
-  Die Bibliothek liefert ihre jährlichen Statistikdaten im BesEx-Format. Diese Rohdaten werden im Data Hub harmonisiert und im Objektspeicher [RustFS](/docs/bausteine/2_1_datenverwaltung/Minio) abgelegt.
+  Die Bibliothek liefert ihre jährlichen Statistikdaten im BesEx-Format. Diese Rohdaten werden im Data Hub harmonisiert und im Objektspeicher [RustFS](/docs/bausteine/2_1_datenverwaltung/rustfs) abgelegt.
 
 2. **Verarbeitung und Analyse:**  
   Über [Node-RED](/docs/bausteine/2_2_datenverarbeitung/NodeRed) werden die umfangreichen CSV-Dateien automatisch eingelesen, in kleinere Datensätze aufgeteilt und in die [PostgreSQL](/docs/bausteine/2_1_datenverwaltung/pgAdmin)-Datenbank importiert. In der Datenbank werden anschließend bibliothekstypische Kennzahlen berechnet, zum Beispiel:

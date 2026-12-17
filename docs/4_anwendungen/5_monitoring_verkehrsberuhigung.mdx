@@ -132,7 +132,7 @@ Ziel ist es, die bislang ungenutzten Sensordaten für die Verkehrsplanung im Bez
 Im Folgenden eine kurze Zusammenfassung, wie die technische Umsetzung im Data Hub abläuft:
 
 1. **Datenabruf:**
-   Ein automatisierter Workflow ([Apache Airflow](/docs/bausteine/2_2_datenverarbeitung/Airflow)) ruft die Rohdaten regelmäßig aus dem Anbieter-Portal ab und legt sie zunächst unverändert in einem Objektspeicher ([RustFS](/docs/bausteine/2_1_datenverwaltung/Minio)) ab.
+   Ein automatisierter Workflow ([Apache Airflow](/docs/bausteine/2_2_datenverarbeitung/Airflow)) ruft die Rohdaten regelmäßig aus dem Anbieter-Portal ab und legt sie zunächst unverändert in einem Objektspeicher ([RustFS](/docs/bausteine/2_1_datenverwaltung/rustfs)) ab.
 
 2. **Aufbereitung:**
    Aus dem Objektspeicher werden die Daten in eine [PostgreSQL](/docs/bausteine/2_1_datenverwaltung/pgAdmin)-Datenbank übernommen, dort bereinigt, dedupliziert und zu einem einheitlichen Datenmodell zusammengeführt.
