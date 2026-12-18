@@ -4,7 +4,7 @@ import '../../css/tailwind.css';
 
 const toolList = [
   {
-    name: 'minio.svg',
+    name: 'rustfs.svg',
     size: 'w-32 h-32',
     placeholder: 'single_cube_purple.svg',
   },

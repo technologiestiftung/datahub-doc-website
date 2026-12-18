@@ -95,7 +95,7 @@ pgAdmin ist für Benutzer mit grundlegendem Datenbankverständnis geeignet. SQL-
       <p>
       Typische Inputs für die Datenbanken sind:
 
-      - Daten aus Dateien, die in MinIO abgelegt und z.B. über Node-Red oder AirFlow verfügbar gemacht werden.
+      - Daten aus Dateien, die in RustFS abgelegt und z.B. über Node-Red oder AirFlow verfügbar gemacht werden.
       - händische Datenuploads von gut strukturierten Daten aus CSV-Dateien  
       - IoT-Daten
       </p>

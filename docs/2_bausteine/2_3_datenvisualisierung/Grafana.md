@@ -36,7 +36,7 @@ Grafana erlaubt es, Daten aus unterschiedlichen Quellen wie PostgreSQL-Datenbank
 
 ### Grafana im Data Hub
 
-Im Data Hub dient Grafana als Analyse- und Visualisierungstool und baut direkt auf die Datenbanken und ETL-Pipelines auf. Daten aus PostgreSQL-Datenbanken (Roh- und aggregierte Daten), TimescaleDB (IoT- und Sensordaten), MinIO (Objektdaten) oder APIs werden über ETL-Prozesse aufbereitet und für Grafana bereitgestellt. Dashboards bieten Fachabteilungen und Projektteams direkten Zugriff auf Kennzahlen, ohne SQL-Abfragen oder Programmierkenntnisse. Nutzende können Dashboards individuell anpassen, Filter setzen oder Daten exportieren. Durch die Einbettung in den Data Hub-Stack können Dashboards für unterschiedliche Nutzergruppen geteilt werden, sodass Senatsverwaltungen, Bezirksämter oder Projektteams auf konsistente, zentral aufbereitete Daten zugreifen.
+Im Data Hub dient Grafana als Analyse- und Visualisierungstool und baut direkt auf die Datenbanken und ETL-Pipelines auf. Daten aus PostgreSQL-Datenbanken (Roh- und aggregierte Daten), TimescaleDB (IoT- und Sensordaten), RustFS (Objektdaten) oder APIs werden über ETL-Prozesse aufbereitet und für Grafana bereitgestellt. Dashboards bieten Fachabteilungen und Projektteams direkten Zugriff auf Kennzahlen, ohne SQL-Abfragen oder Programmierkenntnisse. Nutzende können Dashboards individuell anpassen, Filter setzen oder Daten exportieren. Durch die Einbettung in den Data Hub-Stack können Dashboards für unterschiedliche Nutzergruppen geteilt werden, sodass Senatsverwaltungen, Bezirksämter oder Projektteams auf konsistente, zentral aufbereitete Daten zugreifen.
 
   <div className="w-full justify-center items-center pt-4">
     <img
@@ -97,7 +97,7 @@ Grafana ist auf Anwenderfreundlichkeit ausgelegt, erfordert aber Grundkenntnisse
 
       - Tabellen aus PostgreSQL-Datenbanken  
       - Sensordaten aus der Timescale-DB   
-      - JSON oder CSV-Dateien aus MinIO  
+      - JSON oder CSV-Dateien aus RustFS
       - APIs von Fachverfahren oder Open Data-Quellen
       </p>
     </div>
