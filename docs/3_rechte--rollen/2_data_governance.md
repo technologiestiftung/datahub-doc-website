@@ -181,8 +181,6 @@ Jedes Projekt im Data Hub durchläuft sieben Schritte, von der ersten Anfrage bi
 
 **7. Support:** Das Data Hub-Team oder ein Dienstleister kommen nur bei neuen Funktionen oder komplexen Erweiterungen hinzu. Mehr dazu im Kapitel [Projekte umsetzen](/docs/projekte_umsetzen).
 
-**Ausblick**
-
 :::warning Hinweis
 
 Bisher existiert noch keine offizielle, abgestimmte Governance. Die hier dargestellten Prozesse sind als erste Vorschläge und als ein Arbeitsstand für die jetzige Phase des prototypischen Betriebs zu verstehen.
