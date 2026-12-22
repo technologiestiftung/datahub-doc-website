@@ -88,7 +88,7 @@ Der Blueprint konkretisiert diesen Ablauf. Er gliedert ein Projekt in sieben Sch
 - Checkpoints sind die Punkte, an denen der Stand gemeinsam geprüft und über das weitere Vorgehen entschieden wird.
 
 <iframe
-  src="/assets/Use Case Canvas und Blueprint.pdf" 
+  docs="/assets/Use Case Canvas und Blueprint.pdf" 
   title="Blueprint des Data Hub-Prozesses"
   width="100%"
   height="600"
