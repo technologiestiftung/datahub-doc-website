@@ -79,7 +79,75 @@ Dabei sind Zugriffe nur möglich, wenn sich die Nutzenden vorher authentifiziert
 
 6. **Übergabe und Festlegung der Pflege- und Aktualisierungsprozesse**
 
-Perspektivisch wäre es empfehlenswert, in den Fach- und Bezirksverwaltungen datenbezogene Prozesse so weit institutionell zu standardisieren, dass jede Behörde über klare, verantwortliche Rollen (beispielsweise Daten-Stewards) verfügt, die das Zusammenarbeiten mit der Datenplattform Data Hub regeln, Standards gemeinsam aushandeln und weitere Use Cases entwickeln. 
+
+**Der Prozess im Detail**
+
+Der Blueprint konkretisiert diesen Ablauf. Er gliedert ein Projekt in sieben Schritte, von der ersten Anfrage bis zum Support, und hält für jeden Schritt zwei Dinge fest:
+
+- Artefakte sind die Ergebnisse, die in einem Schritt entstehen, zum Beispiel ein Dokument, ein Datensatz oder ein Prototyp.
+- Checkpoints sind die Punkte, an denen der Stand gemeinsam geprüft und über das weitere Vorgehen entschieden wird.
+
+<iframe
+  src="/img/Use Case Canvas und Blueprint.pdf" 
+  title="Blueprint des Data Hub-Prozesses"
+  width="100%"
+  height="600"
+></iframe>
+
+*Vorbereitung / Anfrage*
+
+Die Verwaltungsorganisation nimmt Kontakt auf und beschreibt ihr Vorhaben. Die Anfrage ist die Grundlage für das erste Gespräch.
+
+- Artefakte: [Anfrage-Formular](https://citylabberlin.typeform.com/datahub-projekt)
+
+*Exploration und Entscheidung*
+
+In dieser Phase wird geklärt, ob das Vorhaben im Data Hub umgesetzt werden kann. Die Entscheidung fällt in drei Stufen:
+
+- Artefakte: Gesprächsnotizen, gegebenenfalls Case Canvas; Daten
+Checkpoints:
+1. Vorab-Check: Eine erste Einschätzung, ob das Vorhaben grundsätzlich zum Data Hub passt.
+2. Machbarkeitsanalyse: Ein vertiefter Blick auf die Datengrundlage. Dafür müssen die Daten vorliegen.
+3. Finale Zu- oder Absage: Die Entscheidung wird mit der Senatskanzlei abgesprochen und dem Use-Case-Geber mitgeteilt.
+
+*Bedarfskonkretisierung*
+
+Nach der Zusage wird das Vorhaben gemeinsam mit dem Use-Case-Geber ausgearbeitet. Das Use Case Canvas fasst den Anwendungsfall zusammen. Darauf aufbauend werden Bedarfe und Rollen festgehalten. Die Definition of Done legt fest, wann das Projekt als abgeschlossen gilt, die Roadmap beschreibt den Weg dorthin. Am Ende stehen ein Projektplan und gemeinsame Ziele.
+
+Die hier definierten Rollen sind auch die Grundlage für die spätere Vergabe von Zugriffsrechten.
+
+- Artefakte: Use Case Canvas, Bedarfe, Rollen, Definition of Done (DoD) und Roadmap
+- Checkpoint: 4 Projektplan und Ziele
+
+*Konzeption*
+
+Der IST-Blueprint beschreibt, wie der Prozess heute abläuft. Der SOLL-Blueprint zeigt, wie er mit dem Data Hub künftig ablaufen soll. Beide zusammen führen zum Case Konzept, auf dem die technische Umsetzung aufbaut.
+
+- Artefakte: IST-Blueprint, SOLL-Blueprint
+- Checkpoint: 5 Case Konzept
+
+*Technische Umsetzung*
+
+Auf Basis des Konzepts wird der Data Hub konfiguriert und ein Prototyp entwickelt, getestet und schrittweise verbessert. Konzeption und technische Umsetzung sind als Kreislauf angelegt: Erkenntnisse aus dem Testing fließen in das Konzept zurück und können weitere Iterationen auslösen.
+
+- Artefakte: Prototyp
+- Checkpoint: 6 Testing und Iteration
+
+
+*Abschluss / Übergabe*
+
+Das Ergebnis wird mit einer Dokumentation an den Use-Case-Geber übergeben. Bei Bedarf kommt Begleitmaterial hinzu. In dieser Phase werden auch die Pflege- und Aktualisierungsprozesse festgelegt. Mit der Übergabe endet das Projekt.
+
+- Artefakte: Dokumentation, optional Begleitmaterial
+- Checkpoint: 7 Projektende 
+
+*Support*
+
+Nach dem Projektende folgt der Support. Ziel bleibt, dass der Use-Case-Geber das Ergebnis eigenständig nutzt und pflegt. Mehr dazu steht im Kapitel [Projekte umsetzen] (https://data-hub.berlin/docs/projekte_umsetzen).
+
+**Ausblick**
+
+Perspektivisch wäre es empfehlenswert, in den Fach- und Bezirksverwaltungen datenbezogene Prozesse so weit institutionell zu standardisieren, dass jede Behörde über klare, verantwortliche Rollen (beispielsweise Daten-Stewards) verfügt, die das Zusammenarbeiten mit der Datenplattform Data Hub regeln, Standards gemeinsam aushandeln und weitere Use Cases entwickeln.
 
 :::warning Hinweis
 
