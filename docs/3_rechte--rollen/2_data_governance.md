@@ -119,7 +119,7 @@ Die Rollen unterscheiden sich vor allem darin, auf welcher Ebene sie zum Use Cas
 
 **Was wird eingebracht?**
 
-- Verantwortet den Umsetzungsprozess des Use Cases
+- Verantwortet den Umsetzungsprozess des Use Case
 - Verantwortet eine mögliche Verstetigung und Skalierung
 
 **Welche Aufgaben werden übernommen?**
