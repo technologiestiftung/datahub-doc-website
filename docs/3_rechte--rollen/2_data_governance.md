@@ -44,7 +44,7 @@ Diese Fragen werden aktuell in den unterschiedlichen Fachverwaltungen und Bezirk
 
 Das Team des Data Hub kümmert sich in diesem Jahr bei der prototypischen Umsetzung um den fachlichen Betrieb der Datenplattform und die Umsetzung von ersten Use Cases. Ein Team zu stellen, welches sich um die Konfiguration und Vergabe von Rechten (Rechte-/Rollenmanagement) auf der Plattform kümmert, wird in anderen Kommunen bereits erfolgreich umgesetzt. Wir dokumentieren hier unsere Learnings und Erkenntnisse zum Thema Governance. 
 
-Der Data Hub verfügt über die Möglichkeit, Datenzugriffe auf genau die Datensätze und Module (beispielsweise Superset oder Grafana) des Data Hub zu beschränken, die für die Umsetzung des jeweiligen Use Cases nötig sind. Das Data Hub-Team setzt die Konfiguration der Plattform in Absprache mit der Verwaltung um. Wir folgen hierbei den Prinzipien minimaler Rechtevergabe zum Schutz gegegbenfalls sensibler Daten und Reduzierung potenzieller Risiken, auch wenn sich die bisherigen Use Cases auf offene Daten beschränken.  
+Der Data Hub verfügt über die Möglichkeit, Datenzugriffe auf genau die Datensätze und Module (beispielsweise Superset oder Grafana) des Data Hub zu beschränken, die für die Umsetzung des jeweiligen Use Case nötig sind. Das Data Hub-Team setzt die Konfiguration der Plattform in Absprache mit der Verwaltung um. Wir folgen hierbei den Prinzipien minimaler Rechtevergabe zum Schutz gegegbenfalls sensibler Daten und Reduzierung potenzieller Risiken, auch wenn sich die bisherigen Use Cases auf offene Daten beschränken.  
 
 Die dadurch entstehenden, getrennten „Bereiche” innerhalb der Plattform werden als Dataspaces bezeichnet. 
 
@@ -64,7 +64,7 @@ Dabei sind Zugriffe nur möglich, wenn sich die Nutzenden vorher authentifiziert
 
 ## Rollen auf Seiten des Use Case-Gebers
 
-Für die erfolgreiche Umsetzung eines Use Cases braucht es klare Rollen in der Verwaltungsorganisation, die den Use Case einbringt. Wir haben die folgenden Rollen identifiziert, die beim Use Case-Geber mit einer konkreten Ansprechperson besetzt sein sollten. Perspektivisch wäre es empfehlenswert, solche Rollen in den Fach- und Bezirksverwaltungen institutionell zu verankern, sodass jede Behörde über klare Verantwortliche verfügt, die die Zusammenarbeit mit dem Data Hub regeln und weitere Use Cases entwickeln.
+Für die erfolgreiche Umsetzung eines Use Case braucht es klare Rollen in der Verwaltungsorganisation, die den Use Case einbringt. Wir haben die folgenden Rollen identifiziert, die beim Use-Case-Geber mit einer konkreten Ansprechperson besetzt sein sollten. Perspektivisch wäre es empfehlenswert, solche Rollen in den Fach- und Bezirksverwaltungen institutionell zu verankern, sodass jede Behörde über klare Verantwortliche verfügt, die die Zusammenarbeit mit dem Data Hub regeln und weitere Use Cases entwickeln.
 
 Die Rollen unterscheiden sich vor allem darin, auf welcher Ebene sie zum Use Case beitragen. Die **Use Case Owner:in** verantwortet den Use Case auf Leitungsebene: Diese Rolle erteilt das Mandat, liefert fachlichen Input und stellt sicher, dass die Daten rechtmäßig genutzt werden. Die **Data Owner:in** ist für die Daten selbst zuständig, von der rechtzeitigen Lieferung in ausreichender Qualität bis zur dauerhaften Pflege des Datenprodukts. Die **Projektmanager:in** steuert die Umsetzung im Alltag: Sie ist die zentrale Ansprechperson für das Data Hub-Team, legt gemeinsam mit dem Product Owner das Zielbild fest und kümmert sich um Planung, Fristen und die Einbindung der Stakeholder. Die **Datenschützer:in** ist keine dauerhaft eingebundene Rolle, sondern wird anlassbezogen hinzugezogen, um die rechtssichere Umsetzung zu unterstützen.
 
@@ -119,7 +119,7 @@ Die Rollen unterscheiden sich vor allem darin, auf welcher Ebene sie zum Use Cas
 
 **Was wird eingebracht?**
 
-- Verantwortet den Umsetzungsprozess des Use Cases
+- Verantwortet den Umsetzungsprozess des Use Case
 - Verantwortet eine mögliche Verstetigung und Skalierung
 
 **Welche Aufgaben werden übernommen?**
