@@ -6,6 +6,8 @@ description: Dies ist der zentrale Wissensspeicher des prototypischen Data Hub B
 ---
 
 import styles from '../docs.module.css';
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 <div className={styles.doccontainer}>
 
@@ -60,6 +62,98 @@ Zu jedem Use Case müssen Rollen definiert und deren benötigte Privilegien fest
 
 Dabei sind Zugriffe nur möglich, wenn sich die Nutzenden vorher authentifiziert haben. 
 
+## Rollen auf Seiten des Use-Case-Gebers
+
+Für die erfolgreiche Umsetzung eines Use Cases braucht es klare Rollen in der Verwaltungsorganisation, die den Use Case einbringt. Wir haben die folgenden Rollen identifiziert, die beim Use-Case-Geber mit einer konkreten Ansprechperson besetzt sein sollten. Perspektivisch wäre es empfehlenswert, solche Rollen in den Fach- und Bezirksverwaltungen institutionell zu verankern, sodass jede Behörde über klare Verantwortliche verfügt, die die Zusammenarbeit mit dem Data Hub regeln und weitere Use Cases entwickeln.
+
+Die Rollen unterscheiden sich vor allem darin, auf welcher Ebene sie zum Use Case beitragen. Die **Use Case Owner:in** verantwortet den Use Case auf Leitungsebene: Diese Rolle erteilt das Mandat, liefert fachlichen Input und stellt sicher, dass die Daten rechtmäßig genutzt werden. Die **Data Owner:in** ist für die Daten selbst zuständig, von der rechtzeitigen Lieferung in ausreichender Qualität bis zur dauerhaften Pflege des Datenprodukts. Die **Projektmanager:in** steuert die Umsetzung im Alltag: Sie ist die zentrale Ansprechperson für das Data Hub-Team, legt gemeinsam mit dem Product Owner das Zielbild fest und kümmert sich um Planung, Fristen und die Einbindung der Stakeholder. Die **Datenschützer:in** ist keine dauerhaft eingebundene Rolle, sondern wird anlassbezogen hinzugezogen, um die rechtssichere Umsetzung zu unterstützen.
+
+### Benötigte Rollen pro Use Case
+
+<Tabs defaultValue="use-case-owner" values={[
+    { label: 'Use Case Owner:in', value: 'use-case-owner' },
+    { label: 'Data Owner:in', value: 'data-owner' },
+    { label: 'Projektmanager:in', value: 'projektmanager' },
+    { label: 'Datenschützer:in', value: 'datenschuetzer' },
+]}>
+
+  <TabItem value="use-case-owner">
+    <div className="tabs__content">
+
+**Was wird eingebracht?**
+
+- Erteilt das Mandat für den Use Case
+- Liefert fachlichen Input aus der eigenen Organisation
+- Schafft Rechtssicherheit für die Datennutzung
+
+**Welche Aufgaben werden übernommen?**
+
+- Nimmt an Kick-Off und Abschluss teil
+- Behält den Überblick über den Use Case (Oversight)
+- Stellt die rechtmäßige Nutzung der Daten sicher
+- Stimmt Rechte und Rollen im Data Hub ab
+
+</div>
+  </TabItem>
+
+  <TabItem value="data-owner">
+    <div className="tabs__content">
+
+**Was wird eingebracht?**
+
+- Stellt die benötigten Input-Daten bereit
+- Bringt Expertise zu Daten und Fachverfahren ein
+
+**Welche Aufgaben werden übernommen?**
+
+- Liefert Daten rechtzeitig und in ausreichender Qualität
+- Stimmt die Datenlieferung mit dem Data Hub-Team ab
+- Arbeitet bei Bedarf aktiv am Datenprodukt mit
+- Pflegt und aktualisiert das Datenprodukt dauerhaft (nach Absprache)
+
+</div>
+  </TabItem>
+
+  <TabItem value="projektmanager">
+    <div className="tabs__content">
+
+**Was wird eingebracht?**
+
+- Verantwortet den Umsetzungsprozess des Use Cases
+- Verantwortet eine mögliche Verstetigung und Skalierung
+
+**Welche Aufgaben werden übernommen?**
+
+- Ist zentrale Ansprechperson für das Data Hub-Team
+- Legt mit dem Product Owner das Zielbild fest (Definition of Done)
+- Plant das Projekt und stimmt Fristen ab
+- Informiert und beteiligt alle relevanten Stakeholder
+- Arbeitet aktiv an der Zielerreichung mit
+- Nimmt an Abstimmungsterminen mit dem Data Hub-Team teil
+- Unterstützt die Öffentlichkeitsarbeit
+- Steuert optional externe Dienstleister
+
+</div>
+  </TabItem>
+
+  <TabItem value="datenschuetzer">
+    <div className="tabs__content">
+
+*Wird anlassbezogen hinzugezogen.*
+
+**Was wird eingebracht?**
+
+- Unterstützt das Use-Case-Team bei der rechtssicheren Umsetzung
+
+**Welche Aufgaben werden übernommen?**
+
+- Berät Use Case Owner:in und Projektmanager:in bei Bedarf
+
+</div>
+  </TabItem>
+
+</Tabs>
+
 ## Beispielhafter Ablauf einer Use Case-Umsetzung 
 
 1. **Kontaktaufnahme der Verwaltungsorganisation** (Use-Case-Geber) über Data Hub-Team der Technologiestiftung Berlin oder die Arbeitsgruppe Smart City & Datenmanagement (6 B III) der Senatskanzlei 
@@ -78,8 +172,6 @@ Dabei sind Zugriffe nur möglich, wenn sich die Nutzenden vorher authentifiziert
 5. **Umsetzung des Use Cases / Erstellung des Datenprodukts**
 
 6. **Übergabe und Festlegung der Pflege- und Aktualisierungsprozesse**
-
-Perspektivisch wäre es empfehlenswert, in den Fach- und Bezirksverwaltungen datenbezogene Prozesse so weit institutionell zu standardisieren, dass jede Behörde über klare, verantwortliche Rollen (beispielsweise Daten-Stewards) verfügt, die das Zusammenarbeiten mit der Datenplattform Data Hub regeln, Standards gemeinsam aushandeln und weitere Use Cases entwickeln. 
 
 :::warning Hinweis
 
