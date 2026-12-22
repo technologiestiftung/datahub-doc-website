@@ -77,15 +77,15 @@ Jedes Projekt im Data Hub durchläuft sieben Schritte, von der ersten Anfrage bi
 
 **2. Exploration und Entscheidung:** Gemeinsam wird geprüft, ob das Vorhaben zu den technischen Möglichkeiten des Data Hub und zu den Kapazitäten des Teams passt. Nach einer ersten Einschätzung folgt ein genauerer Blick auf die Daten. Diese sollten dafür bereits vorliegen. Über die Zu- oder Absage wird in Absprache mit der Senatskanzlei entschieden.
 
-**3. Bedarfskonkretisierung:** In einem Kick-off werden Ziele, Rahmenbedingungen und Rollen festgelegt: Product Owner und Data Engineer im Data Hub-Team sowie eine feste Ansprechperson beim Use Case-Geber. Zusammen wird festgehalten, wann das Projekt als abgeschlossen gilt und wie der Weg dorthin aussieht. Die hier definierten Rollen sind zugleich die Grundlage für die spätere Vergabe von Zugriffsrechten.
+**3. Bedarfskonkretisierung:** In einem Kick-off werden Ziele, Rahmenbedingungen und Rollen festgelegt, zum Beispiel eine Product Ownerin oder ein Product Owner im Data Hub-Team, wer die technische Umsetzung übernimmt und eine feste Ansprechperson beim Use Case-Geber. Zusammen wird festgehalten, wann das Projekt als abgeschlossen gilt und wie der Weg dorthin aussieht. Die hier definierten Rollen sind zugleich die Grundlage für die spätere Vergabe von Zugriffsrechten.
 
 **4. Konzeption:** Es wird beschrieben, wie der Prozess heute abläuft und wie er mit dem Data Hub künftig ablaufen soll. Daraus entsteht das Konzept für die technische Umsetzung.
 
-**5. Technische Umsetzung:** Das Data Hub-Team richtet einen Dataspace ein, vergibt die Zugriffsrechte und entwickelt das Datenprodukt als Prototyp. Konzeption und Umsetzung greifen dabei ineinander: Erkenntnisse aus dem Testen fließen zurück ins Konzept, bis das Ergebnis passt.
+**5. Technische Umsetzung:** Das Data Hub-Team richtet einen Dataspace ein und vergibt die Zugriffsrechte. Das Datenprodukt entsteht als Prototyp, je nach Projekt durch das Data Hub-Team, einen Dienstleister oder die Verwaltung selbst (siehe [Projekte umsetzen](/docs/projekte_umsetzen)). Konzeption und Umsetzung greifen dabei ineinander: Erkenntnisse aus dem Testen fließen zurück ins Konzept, bis das Ergebnis passt.
 
 **6. Abschluss und Übergabe:** Das Ergebnis wird mit einer Dokumentation an den Use Case-Geber übergeben. Gemeinsam wird festgelegt, wer die Daten künftig pflegt und aktualisiert.
 
-**7. Support:** Auch nach Projektende unterstützt das Data Hub-Team bei Fragen. Ziel ist, dass der Use Case-Geber das Ergebnis eigenständig nutzt und pflegt. Mehr dazu im Kapitel [Projekte umsetzen](/docs/projekte_umsetzen).
+**7. Support:** Ziel ist, dass der Use Case-Geber das Ergebnis eigenständig nutzt und pflegt. Das Data Hub-Team oder ein Dienstleister kommt nur bei neuen Funktionen oder komplexen Erweiterungen hinzu. Mehr dazu im Kapitel [Projekte umsetzen](/docs/projekte_umsetzen).
 
 **Ausblick**
 
