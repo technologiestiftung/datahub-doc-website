@@ -60,90 +60,32 @@ Zu jedem Use Case müssen Rollen definiert und deren benötigte Privilegien fest
 
 Dabei sind Zugriffe nur möglich, wenn sich die Nutzenden vorher authentifiziert haben. 
 
-## Beispielhafter Ablauf einer Use Case-Umsetzung 
+## Ablauf einer Use Case-Umsetzung
 
-1. **Kontaktaufnahme der Verwaltungsorganisation** (Use-Case-Geber) über Data Hub-Team der Technologiestiftung Berlin oder die Arbeitsgruppe Smart City & Datenmanagement (6 B III) der Senatskanzlei 
+Jedes Projekt im Data Hub durchläuft sieben Schritte, von der ersten Anfrage bis zum Support. Die Grafik zeigt, welche Ergebnisse (Artefakte) in jedem Schritt entstehen und an welchen Checkpoints gemeinsam über das weitere Vorgehen entschieden wird.
 
-2. **Rücksprache mit dem Data Hub-Team** zu Umsetzbarkeit (Passung zu den technischen Möglichkeiten des Data Hub) und Kapazitäten 
+  <div className="w-full justify-center items-center pt-4 pb-6">
+    <img
+      src={require('./assets/blueprint_prozess.png').default}
+      alt="Blueprint des Data Hub-Prozesses mit sieben Schritten, den jeweiligen Artefakten und sieben Checkpoints"
+      className="block h-auto w-full justify-center items-center mx-auto"
+    />
+    <figcaption className={styles.imgcaption}>Blueprint des Data Hub-Prozesses</figcaption>
+  </div>
 
-3. **Rückmeldung an Use-Case-Geber:** Kick-Off-Termin zur Klärung von Rahmenbedingungen, konkreter Zieldefinition, der Festlegung von Rollen: 
-        - Product Owner im Data Hub-Team 
-        - Data Engineer (technische Umsetzung) im Data Hub-Team 
-        - Verfügbarer Ansprechpartner bei Use Case-Geber 
+**1. Vorbereitung und Anfrage:** Die Verwaltungsorganisation (Use Case-Geber) meldet sich beim Data Hub-Team der Technologiestiftung Berlin oder bei der Arbeitsgruppe Smart City & Datenmanagement (6 B III) der Senatskanzlei. Am einfachsten geht das über das [Anfrage-Formular](https://citylabberlin.typeform.com/datahub-projekt).
 
-4. **Konfiguration des Data Hub:**
-    - Einrichtung eines Dataspaces 
-    - Vergabe von Zugriffsrechten im Data Hub  
+**2. Exploration und Entscheidung:** Gemeinsam wird geprüft, ob das Vorhaben zu den technischen Möglichkeiten des Data Hub und zu den Kapazitäten des Teams passt. Nach einer ersten Einschätzung folgt ein genauerer Blick auf die Daten. Diese sollten dafür bereits vorliegen. Über die Zu- oder Absage wird in Absprache mit der Senatskanzlei entschieden.
 
-5. **Umsetzung des Use Cases / Erstellung des Datenprodukts**
+**3. Bedarfskonkretisierung:** In einem Kick-off werden Ziele, Rahmenbedingungen und Rollen festgelegt: Product Owner und Data Engineer im Data Hub-Team sowie eine feste Ansprechperson beim Use Case-Geber. Zusammen wird festgehalten, wann das Projekt als abgeschlossen gilt und wie der Weg dorthin aussieht. Die hier definierten Rollen sind zugleich die Grundlage für die spätere Vergabe von Zugriffsrechten.
 
-6. **Übergabe und Festlegung der Pflege- und Aktualisierungsprozesse**
+**4. Konzeption:** Es wird beschrieben, wie der Prozess heute abläuft und wie er mit dem Data Hub künftig ablaufen soll. Daraus entsteht das Konzept für die technische Umsetzung.
 
+**5. Technische Umsetzung:** Das Data Hub-Team richtet einen Dataspace ein, vergibt die Zugriffsrechte und entwickelt das Datenprodukt als Prototyp. Konzeption und Umsetzung greifen dabei ineinander: Erkenntnisse aus dem Testen fließen zurück ins Konzept, bis das Ergebnis passt.
 
-**Der Prozess im Detail**
+**6. Abschluss und Übergabe:** Das Ergebnis wird mit einer Dokumentation an den Use Case-Geber übergeben. Gemeinsam wird festgelegt, wer die Daten künftig pflegt und aktualisiert.
 
-Der Blueprint konkretisiert diesen Ablauf. Er gliedert ein Projekt in sieben Schritte, von der ersten Anfrage bis zum Support, und hält für jeden Schritt zwei Dinge fest:
-
-- Artefakte sind die Ergebnisse, die in einem Schritt entstehen, zum Beispiel ein Dokument, ein Datensatz oder ein Prototyp.
-- Checkpoints sind die Punkte, an denen der Stand gemeinsam geprüft und über das weitere Vorgehen entschieden wird.
-
-<iframe
-  docs="/assets/Use Case Canvas und Blueprint.pdf" 
-  title="Blueprint des Data Hub-Prozesses"
-  width="100%"
-  height="600"
-></iframe>
-
-**Vorbereitung / Anfrage**
-
-Die Verwaltungsorganisation nimmt Kontakt auf und beschreibt ihr Vorhaben. Die Anfrage ist die Grundlage für das erste Gespräch.
-
-- Artefakte: [Anfrage-Formular](https://citylabberlin.typeform.com/datahub-projekt)
-
-**Exploration und Entscheidung**
-
-In dieser Phase wird geklärt, ob das Vorhaben im Data Hub umgesetzt werden kann. Die Entscheidung fällt in drei Stufen:
-
-- Artefakte: Gesprächsnotizen, gegebenenfalls Case Canvas; Daten
-Checkpoints:
-1. Vorab-Check: Eine erste Einschätzung, ob das Vorhaben grundsätzlich zum Data Hub passt.
-2. Machbarkeitsanalyse: Ein vertiefter Blick auf die Datengrundlage. Dafür müssen die Daten vorliegen.
-3. Finale Zu- oder Absage: Die Entscheidung wird mit der Senatskanzlei abgesprochen und dem Use-Case-Geber mitgeteilt.
-
-**Bedarfskonkretisierung**
-
-Nach der Zusage wird das Vorhaben gemeinsam mit dem Use-Case-Geber ausgearbeitet. Das Use Case Canvas fasst den Anwendungsfall zusammen. Darauf aufbauend werden Bedarfe und Rollen festgehalten. Die Definition of Done legt fest, wann das Projekt als abgeschlossen gilt, die Roadmap beschreibt den Weg dorthin. Am Ende stehen ein Projektplan und gemeinsame Ziele.
-
-Die hier definierten Rollen sind auch die Grundlage für die spätere Vergabe von Zugriffsrechten.
-
-- Artefakte: Use Case Canvas, Bedarfe, Rollen, Definition of Done (DoD) und Roadmap
-- Checkpoint: 4 Projektplan und Ziele
-
-**Konzeption**
-
-Der IST-Blueprint beschreibt, wie der Prozess heute abläuft. Der SOLL-Blueprint zeigt, wie er mit dem Data Hub künftig ablaufen soll. Beide zusammen führen zum Case Konzept, auf dem die technische Umsetzung aufbaut.
-
-- Artefakte: IST-Blueprint, SOLL-Blueprint
-- Checkpoint: 5 Case Konzept
-
-**Technische Umsetzung**
-
-Auf Basis des Konzepts wird der Data Hub konfiguriert und ein Prototyp entwickelt, getestet und schrittweise verbessert. Konzeption und technische Umsetzung sind als Kreislauf angelegt: Erkenntnisse aus dem Testing fließen in das Konzept zurück und können weitere Iterationen auslösen.
-
-- Artefakte: Prototyp
-- Checkpoint: 6 Testing und Iteration
-
-
-**Abschluss / Übergabe**
-
-Das Ergebnis wird mit einer Dokumentation an den Use-Case-Geber übergeben. Bei Bedarf kommt Begleitmaterial hinzu. In dieser Phase werden auch die Pflege- und Aktualisierungsprozesse festgelegt. Mit der Übergabe endet das Projekt.
-
-- Artefakte: Dokumentation, optional Begleitmaterial
-- Checkpoint: 7 Projektende 
-
-**Support**
-
-Nach dem Projektende folgt der Support. Ziel bleibt, dass der Use-Case-Geber das Ergebnis eigenständig nutzt und pflegt. Mehr dazu steht im Kapitel [Projekte umsetzen] (https://data-hub.berlin/docs/projekte_umsetzen).
+**7. Support:** Auch nach Projektende unterstützt das Data Hub-Team bei Fragen. Ziel ist, dass der Use Case-Geber das Ergebnis eigenständig nutzt und pflegt. Mehr dazu im Kapitel [Projekte umsetzen](/docs/projekte_umsetzen).
 
 **Ausblick**
 
