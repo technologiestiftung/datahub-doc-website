@@ -2,7 +2,7 @@
 title: Akteure im Sozialraum sichtbar machen
 sidebar_position: 2
 hide_title: true
-description: Wo wirken Akteure, Träger und Netzwerke in Berlin-Neukölln? Mithilfe von Online-Formular, Karten-Tool und dahinterliegender Datenbank können soziale Akteure außerhalb der Verwaltung auf Basis einer Liefervereinbarung Informationen erfassen, aktuell halten und zur Verfügung stellen. 
+description: Wo wirken Akteure, Träger und Netzwerke in Berlin-Neukölln? Mithilfe von Online-Formular, Karten-Tool und dahinterliegender Datenbank können soziale Akteure außerhalb der Verwaltung auf Basis einer Liefervereinbarung Informationen erfassen, aktuell halten und dem Bezirk zur Verfügung stellen. Auf Dashboards bis auf Ebene der Bezirksregion werden so Strukturen und Lücken in der Akteurslandschaft sichtbar und gegebenenfalls Handlungsbedarf deutlich.
 ---
 
 import styles from '../docs.module.css';
@@ -16,7 +16,7 @@ import { CircleStackIcon, BuildingOffice2Icon, UsersIcon } from '@heroicons/reac
     <div>
       <h1>Akteure im Sozialraum sichtbar machen</h1>
         <p className="text-lg">
-         Wo wirken Akteure, Träger und Netzwerke in Berlin-Neukölln? Mithilfe von Online-Formular, Karten-Tool und dahinterliegender Datenbank können soziale Akteure außerhalb der Verwaltung auf Basis einer Liefervereinbarung Informationen erfassen, aktuell halten und zur Verfügung stellen.
+         Wo wirken Akteure, Träger und Netzwerke in Berlin-Neukölln? Mithilfe von Online-Formular, Karten-Tool und dahinterliegender Datenbank können soziale Akteure außerhalb der Verwaltung auf Basis einer Liefervereinbarung Informationen erfassen, aktuell halten und dem Bezirk zur Verfügung stellen. Auf Dashboards bis auf Ebene der Bezirksregion werden so Strukturen und Lücken in der Akteurslandschaft sichtbar und gegebenenfalls Handlungsbedarf deutlich.
         </p>
     </div>
     <div className="w-[250px] xl:flex-[0_0_250px]">
@@ -38,31 +38,45 @@ Die bisher erprobten Prozesse – zuletzt über das CMS Imperia des Landes Berli
 
 •	**Wenig nutzendenfreundlich:** Das Erfassen der Daten in einer über Jahre gewachsenen Tabelle erschwert das Eintragen der Informationen oder das Filtern nach bestimmten Akteuren. Geodaten können nur sehr aufwendig eingetragen werden, eine Adresssuche fehlt. Es bleibt unklar, welche Felder wirklich ausgefüllt werden müssen. So werden Mehrwert und Nutzen der Daten kaum ersichtlich, Visualisierungen und datenbasierte Auswertungen sind nur schwer und mit großem Aufwand umsetzbar.
 
-•	**Eingeschränkte Skalierbarkeit**, da die Datenmengen wachsen und die Erfassung der Daten und die tägliche Arbeit mit den Daten immer unübersichtlicher wird. 
+•	**Eingeschränkte Skalierbarkeit**, da die Datenmengen wachsen und die Erfassung der Daten und die tägliche Arbeit mit den Daten immer unübersichtlicher werden.
 
-•	**Fehlende Rollen- und Rechtesystematik**, da keine Möglichkeit besteht Benutzerrollen zu definieren oder Passwörter für die Eingabe zu nutzen. So kann die Regionalkoordination nur sehr umständlich überprüfen, ob die Daten richtig eingetragen wurden. 
+•	**Fehlende Rollen- und Rechtesystematik**, da keine Möglichkeit besteht, Benutzerrollen zu definieren oder Passwörter für die Eingabe zu nutzen. So kann die Regionalkoordination nur sehr umständlich überprüfen, ob die Daten richtig eingetragen wurden.
+
+•	**Kaum Auswertungs- und Visualisierungsmöglichkeiten:** Bislang können Stadtteilkoordinationen und OESPK die Daten nur wenig intuitiv und mit eingeschränkten Möglichkeiten visualisieren. Ein Tool, um die Erkenntnisse nach außen zu kommunizieren, zum Beispiel an politische Entscheidungstragende, fehlt gänzlich.
 
 
 ## Zielsetzung
 
-Der Data Hub wird eingesetzt, um den Erfassungsprozess zu vereinfachen, zu systematisieren und nutzendenfreundlich zu gestalten. Dadarauf aufbauend kann eine zuverlässige Datenbasis über Akteure im Sozialraum generiert werden.
+Der Data Hub wird eingesetzt, um den Erfassungsprozess zu vereinfachen, zu systematisieren und nutzendenfreundlich zu gestalten. Darauf aufbauend kann eine zuverlässige Datenbasis über Akteure im Sozialraum generiert werden. Zudem sollen die Daten für den gesamten Bezirk oder je Bezirksregion mit Dashboards ausgewertet und sichtbar gemacht werden.
 
 •	**Ein Erfassungsformular auf Basis des Softwarebausteins [Appsmith](/docs/bausteine/2_2_datenverarbeitung/Appsmith)** regelt, standardisiert und steuert die Eingabe der Informationen über Akteure, Träger und Netzwerke. Das Erfassungsformular ist auf den Use Case zugeschnitten und bietet ein intuitives Interface sowie klare Bearbeitungsoptionen, um den Arbeitsaufwand schlank zu halten und die Effizienz zu erhöhen. Eine Integration der Erfassung in eine Kartenansicht auf Basis des Softwarebausteins [Masterportal](/docs/bausteine/2_3_datenvisualisierung/Masterportal) ermöglicht dabei eine adressgenaue Eintragung eines Akteurs.
 
 • **Ein Rollen- und Zugangssystem** regelt, dass verwaltungsexterne Akteure wie die Stadtteilkoordination unabhängig von der Zugehörigkeit zum Bezirksamt Informationen eintragen und anpassen können. Die Regionalkoordination kann in ihrer Rolle Updates kontrollieren und freigeben oder selbstständig Anpassungen am Formular vornehmen und behält die Kontrolle über die vertraglich geregelten Daten-Updates.
 
-•	Eine dem Prozess **dahinterliegende Datenbank** bildet die zentrale Datenquelle (den Single Point of Truth). Bei Bedarf kann aus der Datenbank ein Export gezogen werden, um die Daten für die tägliche Arbeit zu nutzen. Perspektivisch bilden die standardisierten Informationen die Grundlage für Datenvisualisierungen wie Dashboards oder die Darstellung von Netzwerksbeziehungen. Diese Informationen könnten zentrale Akteure identifizieren, Lücken im Netzwerk aufzeigen und gezielte Maßnahmen zur Optimierung der Zusammenarbeit ermöglichen. Zudem können Daten archiviert werden und darauf aufbauend Zeitreihenanalysen durchgeführt werden.
+•	Eine dem Prozess **dahinterliegende Datenbank** bildet die zentrale Datenquelle (den Single Source of Truth). Bei Bedarf kann aus der Datenbank ein Export gezogen werden, um die Daten für die tägliche Arbeit zu nutzen. Perspektivisch bilden die standardisierten Informationen die Grundlage für Datenvisualisierungen wie Dashboards oder die Darstellung von Netzwerksbeziehungen. Damit ließen sich zentrale Akteure identifizieren, Lücken im Netzwerk aufzeigen und gezielte Maßnahmen zur Optimierung der Zusammenarbeit ermöglichen. Zudem können Daten archiviert werden und darauf aufbauend Zeitreihenanalysen durchgeführt werden.
 
 • Eine **Downloadfunktion** der Daten ermöglicht eine stärker auf Nutzende ausgerichtete Arbeit mit den Daten, die für die Vernetzungsarbeit der Stadtteilkoordination elementar ist. So kann nach Akteuren, den Adressen von Einrichtungen, Ansprechpersonen oder sonstige Informationen gefiltert werden und auch für Berichte als Datengrundlage genutzt werden.
+
+• **Interaktive Dashboards** bis auf Ebene der Bezirksregion ermöglichen der OESPK und den Stadtteilkoordinationen vor Ort Analyse- und Visualisierungsmöglichkeiten, um Akteure, Strukturen und Lücken sichtbar zu machen und die Angebotslandschaft besser zu steuern.
 
   <div className="w-full justify-center items-center pt-4">
     <img
       src={require('../assets/akteure_sozialraum_masterportal_appsmith.png').default}
-      alt="Impressionen eines ersten Prototypen des Dashboards"
-      label="Impressionen eines ersten Prototypen des Dashboards"
+      alt="Erfassungsformular mit Kartenansicht"
+      label="Erfassungsformular mit Kartenansicht"
       className="block h-auto w-full xl:w-[80%] justify-center items-center mx-auto"
     />
-    <figcaption className={styles.imgcaption}>Die Erfassung neuer Akteure kann georeferenziert über die Kartenansicht und einem Formular erfolgen. </figcaption>
+    <figcaption className={styles.imgcaption}>Die Erfassung neuer Akteure kann georeferenziert über die Kartenansicht und ein Formular erfolgen.</figcaption>
+  </div>
+
+  <div className="w-full justify-center items-center pt-4">
+    <img
+      src={require('../assets/akteure_sozialraum_dashboard.png').default}
+      alt="Ausschnitt aus dem Dashboard mit den Diagrammen Themen und Netzwerke"
+      label="Ausschnitt aus dem Dashboard mit den Diagrammen Themen und Netzwerke"
+      className="block h-auto w-full xl:w-[80%] justify-center items-center mx-auto"
+    />
+    <figcaption className={styles.imgcaption}>Ausschnitt aus dem Dashboard mit zwei Diagrammen, die übergeordnete Themen der Angebote im Kiez und die Netzwerkstrukturen sichtbar machen.</figcaption>
   </div>
 
 ## Die Umsetzung
@@ -146,9 +160,10 @@ Der Data Hub wird eingesetzt, um den Erfassungsprozess zu vereinfachen, zu syste
 </Tabs>
 
 ### Technische Umsetzung
-- **Erfassung und Kontrolle der Daten**: In **Appsmith** wurde ein Formular erstellt, dass intuitiv zu bedienen ist und alle im Datenmodell definierten Informationen eintragen lässt. Die Kontrolle der Eintragung erfolgt ebenfalls direkt in Appsmith durch das Bezirksamt. Unterstützt wird die georeferenzierte Datenerfassung durch das Kartentool **Masterportal**.
+- **Erfassung und Kontrolle der Daten**: In **Appsmith** wurde ein Formular erstellt, das intuitiv zu bedienen ist und alle im Datenmodell definierten Informationen eintragen lässt. Die Kontrolle der Eintragung erfolgt ebenfalls direkt in Appsmith durch das Bezirksamt. Unterstützt wird die georeferenzierte Datenerfassung durch das Karten-Tool **Masterportal**.
 - Parallel zur Dateneingabe werden die Daten in einer relationellen **Datenbank ([Postgres](/docs/bausteine/2_1_datenverwaltung/pgAdmin))** im Data Hub erfasst.
-- Das **Rechte- und Rollensystem** wird direkt in der Anwendung Appsmith gestaltet. 
+- Das **Rechte- und Rollensystem** wird direkt in der Anwendung Appsmith gestaltet.
+- In **[Apache Superset](/docs/bausteine/2_3_datenvisualisierung/Superset)** werden die Daten in Form von Diagrammen und Karten als interaktive Dashboards präsentiert.
 
 
 <iframe
@@ -163,29 +178,34 @@ Der Data Hub wird eingesetzt, um den Erfassungsprozess zu vereinfachen, zu syste
 Zur Umsetzung wurden Methoden eingesetzt, um den aktuellen Datenerfassungsprozess zu durchdringen sowie Bedarfe und Lösungswege zu diskutieren und zu erproben. 
 
 - Workshops mit dem Bezirksamt Neukölln zur Analyse des Ist-Zustands und Entwicklung von Bedarfen mithilfe der Methoden *Blueprint* und [Entwicklungsmatrix](https://www.oeffentliches-gestalten.de/buch/vorbereiten/ist-zustand-betrachten) 
-- Durchführung eines Experteninterviews mit einer Stadtteilkoordinatorin als Schlüsselakteurin, Betroffene und Power-Userin sowie Präsentation des Erfassungsprozesses bei potenziell Datennutzenden im Bezirksamt Neukölln
+- Durchführung eines Experteninterviews mit einer Stadtteilkoordinatorin als Schlüsselakteurin, Betroffene und Power-Userin sowie Präsentation des Erfassungsprozesses bei potenziellen Datennutzenden im Bezirksamt Neukölln
 - Entwicklung eines umfangreichen Datenmodells für das standardisierte Erfassen der Informationen.
-- Testphase und kontinuierliche Iteration des Datenerfassungsprozess mit der OESPK
+- Testphase und kontinuierliche Iteration des Datenerfassungsprozesses mit der OESPK
+- Abstimmung der Diagrammtypen für das Dashboard sowie Rückkopplung und Schärfung der verwendeten Kategorien mit der OESPK und den Stadtteilkoordinationen, um die Aussagekraft der Daten zu verbessern.
 
 
 ### Zentrale Erkenntnisse
-Ein entscheidender Erfolgsfaktor des Projekts war die konzeptionelle Vorarbeit der Daten- und Regionalkoordination der OESPK für ein Datenmodell. Dieses Datenmodell legt klare Feldnamen und Feldtypen fest und bildet so die Grundlage für die Umsetzung des Formulars in Appsmith. Beim iterativen Aufbau des Formulars wurden auftretende Hürden oder Unklarheiten immer wieder mit der Daten- und Regionalkoordination der OESPK gespiegelt und gelöst. Auch die zu Beginn eingesetzten Methoden, um den bisherigen komplexen Erfassungsprozess zu skizzieren und Bedarfe abzuleiten hat sich als wichtige Vorarbeit herauskristallisiert. So konnten zu Beginn des Projekts Bedarfe und Ziele erarbeitet und ein Minimum Valiable Product (MVP) definiert werden. 
+Ein entscheidender Erfolgsfaktor des Projekts war die konzeptionelle Vorarbeit der Daten- und Regionalkoordination der OESPK für ein Datenmodell. Dieses Datenmodell legt klare Feldnamen und Feldtypen fest und bildet so die Grundlage für die Umsetzung des Formulars in Appsmith. Beim iterativen Aufbau des Formulars wurden auftretende Hürden oder Unklarheiten immer wieder mit der Daten- und Regionalkoordination der OESPK gespiegelt und gelöst. Auch die zu Beginn eingesetzten Methoden, um den bisherigen komplexen Erfassungsprozess zu skizzieren und Bedarfe abzuleiten hat sich als wichtige Vorarbeit herauskristallisiert. So konnten zu Beginn des Projekts Bedarfe und Ziele erarbeitet und ein Minimum Viable Product (MVP) definiert werden. 
 
-Die Erfahrungen aus der Umsetzung mit Postgres, Appsmith und Masterportal liefern wichtige Erkenntnisse für den gesamten Data Hub-Prototypen: Sie zeigen:
+Die Erfahrungen aus der Umsetzung mit Postgres, Appsmith, Masterportal und Superset liefern wichtige Erkenntnisse für den gesamten Data Hub-Prototypen:
 
 - Appsmith eignet sich nur eingeschränkt für komplexere Formulare und Anwendungen. Die Low-Code-Plattform ist in der Pflege und Weiterentwicklung vergleichsweise aufwendig, da Änderungen überwiegend über das User-Interface (UI) vorgenommen werden müssen und dadurch viele manuelle Klicks erforderlich sind. Eine Wiederverwendung oder Erweiterung für weitere Projekte gestaltet sich schwierig, da Appsmith stark auf die visuelle Oberfläche ausgerichtet ist und keine effiziente, codebasierte Weiterentwicklung ermöglicht. Dadurch ist die Lösung langfristig weniger flexibel und aufwendiger zu warten.
 
-- Sehr einfache Formulare lassen sich in Appsmith eventuell auch ohne tiefere Programmierkenntnisse erstellen. In der Praxis erfordern jedoch die meisten Anwendungsfälle eine Vielzahl an Anpassungen und Logik, für die dennoch Programmier-Skills notwendig sind. Dadurch relativiert sich der *No-/Low-Code-Vorteil*, da man für realistische Projekte meist doch Entwicklerexpertise benötigt.
+- Sehr einfache Formulare lassen sich in Appsmith eventuell auch ohne tiefere Programmierkenntnisse erstellen. In der Praxis sind sie dennoch notwendig, denn die meisten Anwendungsfälle erfordern eine Vielzahl an Anpassungen und Logik. Dadurch relativiert sich der *No-/Low-Code-Vorteil*, da man für realistische Projekte meist doch Entwicklerexpertise benötigt.
 
 - Perspektivisch könnten sich Konventionen und Best Practices für Appsmith etablieren, sodass Code-Snippets und Komponenten besser wiederverwendet werden können. Zudem besteht die Möglichkeit, in Zukunft KI-Tools zu nutzen, um die Erstellung und Anpassung von Appsmith-Anwendungen zu unterstützen. Allerdings steht dieser Ansatz noch am Anfang und kann aktuell den Entwicklungsaufwand nur begrenzt reduzieren.
 
-- Ein weiterer wichtiger Aspekt ist die Einführung klarer Konventionen beim Aufsetzen der PostgreSQL-Datenbank. Wir haben dafür ein internes How-to erstellt, das unter anderem Regeln zur Namensgebung, zur Ablage von Metadaten sowie zu Datenstrukturen und Speicherformaten definiert. Es ist entscheidend, bereits zu Beginn ausreichend Zeit in die Planung der Datenbankarchitektur zu investieren, um spätere Anpassungen zu vermeiden und eine konsistente sowie wartbare Datenbasis sicherzustellen.
+- Ein weiterer wichtiger Aspekt ist die Einführung klarer Konventionen beim Aufsetzen der PostgreSQL-Datenbank. Dazu wurde ein internes How-to erstellt, das unter anderem Regeln zur Namensgebung, zur Ablage von Metadaten sowie zu Datenstrukturen und Speicherformaten definiert. Es ist entscheidend, bereits zu Beginn ausreichend Zeit in die Planung der Datenbankarchitektur zu investieren, um spätere Anpassungen zu vermeiden und eine konsistente sowie wartbare Datenbasis sicherzustellen.
 
-- Das Masterportal eignet sich sehr gut als Ergänzung zur Erfassung von Geodaten. Allerdings wäre es sinnvoll, zusätzlich Zeit zu investieren, um das von uns übernommene Plugin insbesondere im Hinblick auf UI und UX weiter zu optimieren. Dadurch ließe sich die Bedienbarkeit verbessern und der Workflow für Nutzende noch effizienter gestalten.
+- Das Masterportal eignet sich sehr gut als Ergänzung zur Erfassung von Geodaten. Allerdings wäre es sinnvoll, zusätzlich Zeit zu investieren, um das übernommene Plugin insbesondere im Hinblick auf UI und UX weiter zu optimieren. Dadurch ließe sich die Bedienbarkeit verbessern und der Workflow für Nutzende noch effizienter gestalten.
+
+- Die Aussagekraft von Dashboards ist nur so gut wie die zugrundeliegenden Kategorien. So wurden viele Informationen von den Stadtteilkoordinationen unter der Kategorie „Sonstiges“ eingetragen, was wiederum zu Informationsverlusten führte, die durch eine Nachschärfung der Kategorien behoben werden konnten.
 
 
 ### Status Quo
 
-Anfang 2026 hat die Stadtteilkoordination die entwickelte Lösung im Data Hub Berlin erstmals angewendet. Für 2026 planen die OESPK Neukölln und das Data Hub Team die Visualisierung der erfassten Daten voranzutreiben und erste Ideen für (interne) Dashboards in [Superset](/docs/bausteine/2_3_datenvisualisierung/Superset) oder die Darstellung von Netzwerkstrukturen zu erarbeiten und sukzessive umsetzen. Als Pilotprojekt ist der Datenerfassungsprozess der Akteure im Sozialraum anschlussfähig zu den übrigen 11 Bezirken im Land Berlin sowie weiteren Projekten der Verwaltung, in denen die Eingabe und Verwaltung von verwaltungsexternen Daten im Mittelpunkt stehen.
+Seit Anfang 2026 wenden die Stadtteilkoordinationen die entwickelte Lösung im Data Hub Berlin an. Ende 2026 wurden die erfassten Daten in zunächst internen Dashboards in [Superset](/docs/bausteine/2_3_datenvisualisierung/Superset) visualisiert. Die OESPK wird perspektivisch die Dashboards pflegen und bei Bedarf weiterentwickeln. Offen sind noch die halbjährliche Veröffentlichung der Daten als Open Data im Berliner Open-Data-Portal sowie die Kommunikation der Dashboards nach außen.
+
+Als Pilotprojekt ist der Datenerfassungsprozess der Akteure im Sozialraum anschlussfähig an die übrigen 11 Bezirke im Land Berlin sowie weitere Projekte der Verwaltung, in denen die Eingabe und Verwaltung von verwaltungsexternen Daten im Mittelpunkt stehen. Mit dem Bezirk Treptow-Köpenick laufen bereits Gespräche über eine Übernahme des Neuköllner Vorgehens, die 2027 fortgesetzt werden sollen.
 
 </div>
