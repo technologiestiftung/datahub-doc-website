@@ -62,7 +62,7 @@ Zu jedem Use Case müssen Rollen definiert und deren benötigte Privilegien fest
 
 Dabei sind Zugriffe nur möglich, wenn sich die Nutzenden vorher authentifiziert haben. 
 
-## Rollen auf Seiten des Use-Case-Gebers
+## Rollen auf Seiten des Use Case-Gebers
 
 Für die erfolgreiche Umsetzung eines Use Case braucht es klare Rollen in der Verwaltungsorganisation, die den Use Case einbringt. Wir haben die folgenden Rollen identifiziert, die beim Use-Case-Geber mit einer konkreten Ansprechperson besetzt sein sollten. Perspektivisch wäre es empfehlenswert, solche Rollen in den Fach- und Bezirksverwaltungen institutionell zu verankern, sodass jede Behörde über klare Verantwortliche verfügt, die die Zusammenarbeit mit dem Data Hub regeln und weitere Use Cases entwickeln.
 
@@ -143,7 +143,7 @@ Die Rollen unterscheiden sich vor allem darin, auf welcher Ebene sie zum Use Cas
 
 **Was wird eingebracht?**
 
-- Unterstützt das Use-Case-Team bei der rechtssicheren Umsetzung
+- Unterstützt das Use Case-Team bei der rechtssicheren Umsetzung
 
 **Welche Aufgaben werden übernommen?**
 
@@ -167,17 +167,17 @@ Jedes Projekt im Data Hub durchläuft sieben Schritte, von der ersten Anfrage bi
     <figcaption className={styles.imgcaption}>Blueprint des Data Hub-Prozesses</figcaption>
   </div>
 
-**1. Vorbereitung und Anfrage:** Die Verwaltungsorganisation (Use-Case-Geber) meldet sich beim Data Hub-Team der Technologiestiftung Berlin oder bei der Arbeitsgruppe Smart City & Datenmanagement (VI B 3) der Senatskanzlei. Am einfachsten geht das über das [Anfrage-Formular](https://citylabberlin.typeform.com/datahub-projekt).
+**1. Vorbereitung und Anfrage:** Die Verwaltungsorganisation (Use Case-Geber) meldet sich beim Data Hub-Team der Technologiestiftung Berlin oder bei der Arbeitsgruppe Smart City & Datenmanagement (VI B 3) der Senatskanzlei. Am einfachsten geht das über das [Anfrage-Formular](https://citylabberlin.typeform.com/datahub-projekt).
 
 **2. Exploration und Entscheidung:** Gemeinsam wird geprüft, ob das Vorhaben zu den technischen Möglichkeiten des Data Hub und zu den Kapazitäten des Teams passt. Nach einer ersten Einschätzung folgt ein genauerer Blick auf die Daten. Diese sollten dafür bereits vorliegen. Über die Zu- oder Absage wird in Absprache mit der Senatskanzlei entschieden.
 
-**3. Bedarfskonkretisierung:** In einem Kick-off werden Ziele, Rahmenbedingungen und Rollen festgelegt, zum Beispiel eine Product Ownerin oder ein Product Owner im Data Hub-Team, wer die technische Umsetzung übernimmt und die Ansprechpersonen beim Use-Case-Geber (siehe oben). Zusammen wird festgehalten, wann das Projekt als abgeschlossen gilt und wie der Weg dorthin aussieht. Die hier definierten Rollen sind zugleich die Grundlage für die spätere Vergabe von Zugriffsrechten.
+**3. Bedarfskonkretisierung:** In einem Kick-off werden Ziele, Rahmenbedingungen und Rollen festgelegt, zum Beispiel eine Product Ownerin oder ein Product Owner im Data Hub-Team, wer die technische Umsetzung übernimmt und die Ansprechpersonen beim Use Case-Geber (siehe oben). Zusammen wird festgehalten, wann das Projekt als abgeschlossen gilt und wie der Weg dorthin aussieht. Die hier definierten Rollen sind zugleich die Grundlage für die spätere Vergabe von Zugriffsrechten.
 
 **4. Konzeption:** Es wird beschrieben, wie der Prozess heute abläuft und wie er mit dem Data Hub künftig ablaufen soll. Daraus entsteht das Konzept für die technische Umsetzung.
 
 **5. Technische Umsetzung:** Das Data Hub-Team richtet einen Dataspace ein und vergibt die Zugriffsrechte. Das Datenprodukt entsteht als Prototyp, je nach Projekt durch das Data Hub-Team, einen Dienstleister oder die Verwaltung selbst (siehe [Projekte umsetzen](/docs/projekte_umsetzen)). Konzeption und Umsetzung greifen dabei ineinander: Erkenntnisse aus dem Testen fließen zurück ins Konzept, bis das Ergebnis passt.
 
-**6. Abschluss und Übergabe:** Das Ergebnis wird mit einer Dokumentation an den Use-Case-Geber übergeben. Gemeinsam wird festgelegt, wer die Daten künftig pflegt und aktualisiert.
+**6. Abschluss und Übergabe:** Das Ergebnis wird mit einer Dokumentation an den Use Case-Geber übergeben. Gemeinsam wird festgelegt, wer die Daten künftig pflegt und aktualisiert.
 
 **7. Support:** Das Data Hub-Team oder ein Dienstleister kommen nur bei neuen Funktionen oder komplexen Erweiterungen hinzu. Mehr dazu im Kapitel [Projekte umsetzen](/docs/projekte_umsetzen).
 
